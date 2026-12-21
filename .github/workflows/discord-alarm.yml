@@ -70,7 +70,7 @@ jobs:
                       return None
                   raise
 
-          MAINT_URL = "https://wonjeong-dev.github.io/MBNG-Advisor/api/v1/maintenance.json"
+          MAINT_URL = "https://mbng-advisor.github.io/MBNG-Advisor/api/v1/maintenance.json"
 
           def load_maint():
               """공지된 점검 시작 시각 목록과 미진행 날짜. 못 읽으면 None"""
