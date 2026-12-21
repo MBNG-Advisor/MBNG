@@ -12,7 +12,7 @@ name: Discord Periodic Alarm
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "7-59/30 * * * *"  # 7분·37분. 예약 실행 계정을 WonJeong-Dev로 바꾸려고 다시 적음(2026-12-21)
   push:
     paths:
       - hole.json
